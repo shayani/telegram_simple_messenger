@@ -7,7 +7,7 @@ It's a simple gem to send messages through Telegram to a user or a group/channel
 To use it, you need and Telegram API KEY (a bot key) and a Chat ID.
 
 ### API KEY
-The API KEY you can get building a new bot through [@BotFather](https://t.me/botfather). Just send a Telegram message to [@BotFather](https://t.me/botfather) and follows the instructions. An API KEY looks like this: `5490951233:AAFZH99VRQuIOH-qweL1fwATf3kna2eBQSE`.
+The API KEY you can get building a new bot through [@BotFather](https://t.me/botfather). Just send a Telegram message to [@BotFather](https://t.me/botfather) and follows the instructions. An API KEY looks like this: `<YOUR_BOT_TOKEN>`.
 
 ### CHAT ID
 Use another Telegram Bot [@RawDataBot](https://t.me/raw_data_bot) to find your own Chat ID or a group/channel Chat ID.
